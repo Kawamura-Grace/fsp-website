@@ -90,9 +90,9 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "pos-register-selection-criteria",
-    title: "飲食店・菓子店のPOSレジの選び方｜比較したい8つの基準",
+    title: "洋菓子店・和菓子屋のPOSレジの選び方｜比較する8つの基準",
     description:
-      "飲食店・菓子店のPOSレジの選び方と、比較するときの基準を整理します。決済手数料・会計ソフト連携・軽減税率対応・インボイス対応など、具体的にチェックすべき8つの基準を挙げます。",
+      "洋菓子店・和菓子屋などの菓子店と飲食店向けに、POSレジを選ぶ8つの基準を整理しました。決済手数料、会計ソフトとの連携、テイクアウトの軽減税率、インボイス対応レシートの確認点がわかります。",
     category: "back-office",
     publishedAt: "2026-09-02",
     contentFile: "article-7.md",
