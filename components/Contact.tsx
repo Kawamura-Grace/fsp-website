@@ -1,15 +1,30 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef } from "react";
 import { sendContactEmail, ContactState } from "@/app/actions/sendContactEmail";
 
 const initialState: ContactState = { status: "idle" };
+
+// gtag は app/layout.tsx のインラインタグで定義される
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
 
 export default function Contact() {
   const [state, formAction, isPending] = useActionState(
     sendContactEmail,
     initialState
   );
+
+  // 送信成功時に GA4 の generate_lead を1回だけ送る（入力内容は含めない）
+  const leadSent = useRef(false);
+  useEffect(() => {
+    if (state.status !== "success" || leadSent.current) return;
+    leadSent.current = true;
+    window.gtag?.("event", "generate_lead", { form_id: "contact" });
+  }, [state.status]);
 
   return (
     <section
