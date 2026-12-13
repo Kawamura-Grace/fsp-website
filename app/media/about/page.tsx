@@ -8,7 +8,7 @@ const pageUrl = `${siteUrl}/media/about`;
 export const metadata: Metadata = {
   title: "運営者情報 | Food & Sweets Partners Media",
   description:
-    "Food & Sweets Partners Mediaの運営者・河村大輔のプロフィールです。パティシエとしての現場経験、事業再生PMとしての実績、姉妹事業Graceの開業準備について紹介します。",
+    "Food & Sweets Partners Mediaの運営者・河村大輔のプロフィールです。パティシエとしての現場経験、事業再生PMとしての実績、姉妹事業Graceの開業について紹介します。",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "運営者情報 | Food & Sweets Partners Media",
