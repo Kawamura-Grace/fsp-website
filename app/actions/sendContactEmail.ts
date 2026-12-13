@@ -15,6 +15,16 @@ export type ContactState = {
   message?: string;
 };
 
+// 入力値をメールのHTMLに差し込む前にエスケープする
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 export async function sendContactEmail(
   _prev: ContactState,
   formData: FormData
@@ -49,18 +59,19 @@ export async function sendContactEmail(
     };
   }
 
-  const subject = `[FSP問い合わせ] ${company ? company + " " : ""}${name} 様`;
+  // 件名に改行が混ざらないようにする
+  const subject = `[FSP問い合わせ] ${company ? company + " " : ""}${name} 様`.replace(/[\r\n]+/g, " ");
   const html = `
     <h2>Food &amp; Sweets Partners へのお問い合わせ</h2>
     <table cellpadding="6" style="border-collapse:collapse">
-      <tr><td><strong>お名前</strong></td><td>${name}</td></tr>
-      ${company ? `<tr><td><strong>会社名</strong></td><td>${company}</td></tr>` : ""}
-      <tr><td><strong>メール</strong></td><td>${email}</td></tr>
-      ${phone ? `<tr><td><strong>電話番号</strong></td><td>${phone}</td></tr>` : ""}
+      <tr><td><strong>お名前</strong></td><td>${escapeHtml(name)}</td></tr>
+      ${company ? `<tr><td><strong>会社名</strong></td><td>${escapeHtml(company)}</td></tr>` : ""}
+      <tr><td><strong>メール</strong></td><td>${escapeHtml(email)}</td></tr>
+      ${phone ? `<tr><td><strong>電話番号</strong></td><td>${escapeHtml(phone)}</td></tr>` : ""}
     </table>
     <hr/>
     <h3>ご相談内容</h3>
-    <p style="white-space:pre-wrap">${message}</p>
+    <p style="white-space:pre-wrap">${escapeHtml(message)}</p>
   `;
 
   try {

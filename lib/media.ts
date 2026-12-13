@@ -223,6 +223,10 @@ export function getDisclaimerBody(): string {
   return readFileSync(path.join(CONTENT_DIR, "disclaimer.md"), "utf-8");
 }
 
+export function getPrivacyBody(): string {
+  return readFileSync(path.join(CONTENT_DIR, "privacy.md"), "utf-8");
+}
+
 export function getArticlesByCategory(): { category: Category; articles: Article[] }[] {
   const order: CategorySlug[] = [
     "startup-procedures",
