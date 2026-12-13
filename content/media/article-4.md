@@ -56,7 +56,7 @@
 
 ### 保健所の相談と同じ時期に動かすこと
 
-QRコード決済の通常の審査は、Squareの公式ヘルプで[最長30日](https://squareup.com/help/jp/ja/article/8370-apply-for-qr-code-payments)とされています。追加の情報を求められると、数か月かかることもあります（2026年12月13日確認）。工事の日程を組む時期に、レジと決済の準備も始めておくと間に合わせやすくなります。
+QRコード決済の通常の審査は、Squareの公式ヘルプで[最長30日](https://squareup.com/help/jp/ja/article/8370-apply-for-qr-code-payments)とされています。追加の情報を求められると、数か月かかることもあります(2026年12月13日確認)。工事の日程を組む時期に、レジと決済の準備も始めておくと間に合わせやすくなります。
 
 - レジの比べ方：[洋菓子店・和菓子屋のPOSレジの選び方](/media/pos-register-selection-criteria)
 - 決済の審査や税率の設定：[菓子店・カフェのSquare導入の流れと費用](/media/square-setup-before-opening)
