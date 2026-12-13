@@ -45,7 +45,7 @@ export async function sendContactEmail(
     console.error("[FSP Contact] RESEND_API_KEY is not set");
     return {
       status: "error",
-      message: "メール送信の設定が完了していません。直接メールでご連絡ください。",
+      message: "送信できませんでした。時間を置いてお試しください。",
     };
   }
 
