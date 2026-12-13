@@ -73,7 +73,7 @@ const jsonLd = {
   },
   contactPoint: {
     "@type": "ContactPoint",
-    email: "kawamura@grace-foods.com",
+    url: `${siteUrl}/#contact`,
     contactType: "customer service",
   },
   founder: {

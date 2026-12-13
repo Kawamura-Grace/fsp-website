@@ -61,52 +61,10 @@ export default function Contact() {
         >
           初回ヒアリングは無料です。現状の整理だけでもお気軽にどうぞ。
           <br className="max-md:hidden" />
-          メールでの直接のお問い合わせ、もしくは下記フォームからご連絡ください。
+          下記フォームからご連絡ください。
         </p>
 
-        <div className="grid grid-cols-[1fr_1.4fr] gap-[72px] items-start max-md:grid-cols-1 max-md:gap-12">
-
-          {/* 直接連絡 */}
-          <div
-            className="pr-12 max-md:pr-0 max-md:pb-12"
-            style={{
-              borderRight: "1px solid rgba(242,232,221,0.2)",
-            }}
-          >
-            <div
-              className="font-c text-[11px] tracking-[0.5em] uppercase font-semibold mb-5"
-              style={{ color: "#D4A43A" }}
-            >
-              Direct
-            </div>
-            <div className="space-y-[22px]">
-              <div>
-                <div
-                  className="font-sm text-[11px] tracking-[0.2em] uppercase mb-1.5"
-                  style={{ color: "#8B7B82" }}
-                >
-                  Email
-                </div>
-                <div className="font-eb text-[18px] tracking-[0.04em]">
-                  <a
-                    href="mailto:kawamura@grace-foods.com"
-                    className="contact-link"
-                  >
-                    kawamura@grace-foods.com
-                  </a>
-                </div>
-              </div>
-            </div>
-            <p
-              className="font-sm text-[12px] italic leading-[1.9] mt-8"
-              style={{ color: "#F2E8DD", opacity: 0.7 }}
-            >
-              お急ぎの場合や、具体的な案件内容をすでにお持ちの方は、
-              <br className="max-md:hidden" />
-              直接メールでのご連絡をおすすめします。
-            </p>
-          </div>
-
+        <div className="max-w-[640px]">
           {/* フォーム */}
           <div>
             <div
@@ -121,12 +79,9 @@ export default function Contact() {
                 className="font-sm text-[16px] leading-[2]"
                 style={{ color: "#F2E8DD" }}
               >
-                <p className="mb-4">
+                <p>
                   お問い合わせありがとうございます。<br />
-                  内容を確認のうえ、2営業日以内にご連絡いたします。
-                </p>
-                <p style={{ color: "#D4A43A" }}>
-                  kawamura@grace-foods.com よりご返信します。
+                  内容を確認のうえ、土日祝・年末年始を除く48時間以内にご連絡いたします。
                 </p>
               </div>
             ) : (
