@@ -59,7 +59,8 @@ export async function sendContactEmail(
     };
   }
 
-  const subject = `[FSP問い合わせ] ${company ? company + " " : ""}${name} 様`;
+  // 件名に改行が混ざらないようにする
+  const subject = `[FSP問い合わせ] ${company ? company + " " : ""}${name} 様`.replace(/[\r\n]+/g, " ");
   const html = `
     <h2>Food &amp; Sweets Partners へのお問い合わせ</h2>
     <table cellpadding="6" style="border-collapse:collapse">
