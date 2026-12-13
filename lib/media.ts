@@ -187,7 +187,7 @@ export const ARTICLES: Article[] = [
     slug: "square-setup-before-opening",
     title: "菓子店・カフェのSquare導入の流れと費用｜開業前に洋菓子店で入れて分かったこと",
     description:
-      "菓子店・カフェが開業前にSquare(スクエア)を導入する流れと費用を、洋菓子店での実体験にもとづいて整理。手順、手数料、審査の待ち時間、税率8%・10%の設定、ケーキ予約の受け方でつまずいた点まで書きます。",
+      "Squareの導入手順を、洋菓子店で実際に設定した順に解説。端末の価格、決済手数料の条件、8%と10%の税率設定でつまずいた点、QRコード決済の審査、予約の受け方まで。",
     category: "back-office",
     publishedAt: "2026-11-17",
     contentFile: "article-17.md",
