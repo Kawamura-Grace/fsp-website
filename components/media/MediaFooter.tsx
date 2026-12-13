@@ -31,6 +31,12 @@ export default function MediaFooter() {
             免責事項（アフィリエイト広告について）
           </Link>
           <Link
+            href="/privacy"
+            className="text-white/70 hover:text-white transition-colors"
+          >
+            プライバシーポリシー
+          </Link>
+          <Link
             href="/#contact"
             className="text-white/70 hover:text-white transition-colors"
           >

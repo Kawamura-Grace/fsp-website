@@ -10,7 +10,13 @@ export default function Footer() {
       }}
     >
       <div className="max-w-[1100px] mx-auto px-8 max-sm:px-5">
-        <nav className="flex justify-end mb-8">
+        <nav className="flex justify-end items-center flex-wrap gap-x-8 gap-y-3 mb-8">
+          <Link
+            href="/privacy"
+            className="font-sm text-[13px] text-white/70 hover:text-white transition-colors"
+          >
+            プライバシーポリシー
+          </Link>
           <Link
             href="/media"
             className="font-c text-[14px] tracking-[0.3em] uppercase font-semibold hover:opacity-80 transition-opacity"

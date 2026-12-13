@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState, useEffect, useRef } from "react";
 import { sendContactEmail, ContactState } from "@/app/actions/sendContactEmail";
 
@@ -101,6 +102,24 @@ export default function Contact() {
                     {state.message}
                   </p>
                 )}
+
+                <p
+                  className="font-sm text-[13px] leading-[1.9]"
+                  style={{ color: "#F2E8DD" }}
+                >
+                  いただいた情報は、お問い合わせへの回答と、ご相談内容に関するご連絡・ご提案に使います。
+                  <br />
+                  詳しくは
+                  {/* 入力中の内容が消えないよう別タブで開く */}
+                  <Link
+                    href="/privacy"
+                    target="_blank"
+                    className="underline underline-offset-4"
+                  >
+                    プライバシーポリシー
+                  </Link>
+                  をご覧ください。
+                </p>
 
                 <div className="mt-2">
                   <button
