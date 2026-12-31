@@ -6,6 +6,7 @@ import Principal from "@/components/Principal";
 import Results from "@/components/Results";
 import Process from "@/components/Process";
 import MediaSection from "@/components/MediaSection";
+import Pricing from "@/components/Pricing";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -20,6 +21,7 @@ export default function Home() {
       <Results />
       <Process />
       <MediaSection />
+      <Pricing />
       <Contact />
       <Footer />
     </>
